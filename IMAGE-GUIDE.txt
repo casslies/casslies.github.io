@@ -1,0 +1,48 @@
+HOW TO SWAP A PICTURE
+1. Export your picture as a .jpg and give it the exact name below (all lowercase).
+2. On GitHub, open your repo, open the img folder, then Add file > Upload files.
+3. Drop the picture in and click Commit changes. It replaces the old one.
+4. Wait a minute or two and refresh the site. Still old? Press Ctrl+Shift+R (Cmd+Shift+R on Mac).
+Keep each file under about 1 MB so the site stays fast.
+
+JOB PAGE INTRO PHOTOS (cropped to fit, about 1000 x 700)
+card-twitch.jpg  card-warframe.jpg  card-chatime.jpg  card-warriors.jpg
+
+JOB PAGE BANNERS (optional, about 2000 x 500; covers the pixel scene at the top of a job page if you add one)
+banner-twitch.jpg  banner-warframe.jpg  banner-chatime.jpg  banner-warriors.jpg
+
+TWITCH (any shape, about 600 wide)
+p-su.jpg        Streamer University
+p-prom.jpg      Streamer Prom
+p-cudi.jpg      Kid Cudi
+WARFRAME
+wf-box.png      Gift box cut-out (transparent background)
+wf-brief-1.jpg  wf-brief-2.jpg  wf-brief-3.jpg     Creator brief slides (about 1600 wide)
+CHATIME
+p-miss.jpg      Little Miss post (about 600 wide)
+p-wheel.jpg     Prize wheel photo (about 1400 wide)
+WARRIORS ESPORTS
+we-game-1 to we-game-3.jpg     Game day graphics (square)
+we-post-1 to we-post-3.jpg     Social posts
+we-lan-1.jpg  we-lan-2.jpg     Tournament photos
+
+ABOUT PAGE PHOTOS (about 1300 on the longest side, all .jpg)
+a-headshot (4:5 portrait, about 720 x 900)
+OFF THE CLOCK
+Photos (.jpg), used on the page and when opened:
+a-golem  a-stage  a-bridge  a-giratina  a-aquarium  a-desert  a-yosemite  a-dogs  a-sushi-1  a-sushi-4  (a-sushi-3 shows in the photo viewer only)
+Cut-outs (.webp, see-through background):
+s-trophy  s-sketch  s-binder  s-painting  s-cat  s-plate
+Photos that open when a cut-out is clicked (.jpg):
+a-trophy  a-counterstrike  a-cards  a-painting  a-cat  a-sushi-2  (a-dog shows in the photo viewer only)
+To change a label or move a picture, open index.html and find "const HOBBY". The notes there explain each number.
+
+TOOL LOGOS (square .svg files)
+t-x  t-instagram  t-tiktok  t-sprout  t-drive  t-asana  t-airtable  t-capcut  t-figma   (all .svg)
+
+ADDING VIEW COUNTS
+Open index.html on GitHub, click the pencil, find the project name, and change
+  views:[]
+to
+  views:[['X','000K views'],['IG','000K views'],['TT','000K views']]
+with your real numbers.
